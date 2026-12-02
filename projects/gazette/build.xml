@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+
+<project name="Gazette" basedir=".">
+
+	<property file="ant.properties"/>
+
+	<description>
+		Extracting Information from The Gazettee.
+	</description>
+
+	<target name="extract">
+		<xslt in="${data}/gazette.xhtml" out="results/out.xml" style="xsl/extract.xsl" force="true"/>
+	</target>
+	
+</project>

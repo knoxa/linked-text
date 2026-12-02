@@ -259,8 +259,8 @@
 		<attribute>J. R. W. Humphreys</attribute>
 	</object>
 	<object name="X72">
-		<attribute>Anraham James</attribute>
 		<attribute>Abraham James</attribute>
+		<attribute>Anraham James</attribute>
 	</object>
 	<object name="X73">
 		<attribute>Wm. Fordyce</attribute>
@@ -550,9 +550,9 @@
 		<attribute>Henry Tonson</attribute>
 	</object>
 	<object name="X152">
+		<attribute>Charles Sankey</attribute>
 		<attribute>Charles Snakey</attribute>
 		<attribute>Sankey</attribute>
-		<attribute>Charles Sankey</attribute>
 	</object>
 	<object name="X153">
 		<attribute>Alexander Stiell</attribute>
