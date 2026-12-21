@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+
+<project name="HTML" basedir=".">
+
+	<property file="ant.properties"/>
+
+	<description>
+		Displaying data on an Interactive Map (Peripleo).
+	</description>
+	
+	<target name="make-csv">
+		<xslt in="/D:/geospatial/KML/conflict/battles.kml" out="places.txt" style="xsl/kml-csv.xsl" force="true"/>
+	</target>
+	
+</project>
