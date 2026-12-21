@@ -75,3 +75,28 @@ Can add some structure to KML using folders: Geometries in the same folder are a
 Can make explicit associations in KML using ExtendedData element or RDFa markup.
 For example, the location of a military operation may be a collection of points in a folder.
 
+---
+
+place map: key is any place name (preferred or alternate label), value is preferred label, which is also the name of a KML PLaceMark
+
+files map: key is the name of a KML PlaceMark, value is the KML file containing it.
+
+Two different placemarks in the same KML file may have the same name.
+I can distinguish between them by adding an `@id` attribute, or I can make the names different by adding a qualifier to one or both.
+
+I can add alternate names to a placemark, so modifying the name needn't cause a problem.
+If a placemark name is unique within a KML file I can use it as an identifier.
+
+
+KML allows placemarks to be collected into folders.
+This is useful for events covering several places.
+I can get the same effect by mapping a placemark name to a category label, but the placemark name might not be unique across KML files.
+If the folder label is only meaningful within the context of a KML file, I need to either allow for something like folders in my Geometry class,
+or I need to split folders into several separate Geometry/KML objects.
+
+
+
+
+
+
+
