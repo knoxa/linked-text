@@ -12,4 +12,8 @@
 		<xslt in="/D:/geospatial/KML/conflict/battles.kml" out="places.txt" style="xsl/kml-csv.xsl" force="true"/>
 	</target>
 	
+	<target name="make-json">
+		<xslt in="/D:/GitHub/cakes/doc.xml" out="json.txt" style="xsl/xml-json.xsl" force="true"/>
+	</target>
+	
 </project>
