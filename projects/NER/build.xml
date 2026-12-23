@@ -12,7 +12,7 @@
 	-->
 	
 	<target name="terms">
-		<xslt in="/C:/workspaces/development/DOMEX/kml/diary.kml" out="${temp}/dictionary.xml" style="xsl/dictionary-earth.xsl" force="true"/>
+		<xslt in="/D:/geospatial/KML/ireland.kml" out="${temp}/dictionary.xml" style="xsl/dictionary-earth.xsl" force="true"/>
 	</target>
 		
 	<target name="html-dict" description="Parser output as HTML">

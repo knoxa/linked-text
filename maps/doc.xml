@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OBJECT>
+	<STRING name="@id">places</STRING>
+	<STRING name="type">FeatureCollection</STRING>
+	<STRING name="@context">https://w3id.org/locolligo/contexts/linkedplaces.jsonld
+	</STRING>
+	<ARRAY name="features">
+		<OBJECT>
+			<STRING name="@id">N65579</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Blenheim (1704)</STRING>
+				<STRING name="url">https://en.wikipedia.org/wiki/Battle_of_Blenheim
+				</STRING>
+			</OBJECT>
+			<ARRAY name="geometry">
+			<OBJECT>
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-0.12711</NUMBER>
+					<NUMBER>51.4963</NUMBER>
+				</ARRAY>
+			</OBJECT>
+			<OBJECT>
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10.6</NUMBER>
+					<NUMBER>48.645</NUMBER>
+				</ARRAY>
+			</OBJECT>
+			</ARRAY>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">N65601</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Ramillies (1706)</STRING>
+				<STRING name="url">https://en.wikipedia.org/wiki/Battle_of_Ramillies
+				</STRING>
+			</OBJECT>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>4.9128</NUMBER>
+					<NUMBER>50.6386</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">N65623</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Oudenaarde (1708)</STRING>
+				<STRING name="url">https://en.wikipedia.org/wiki/Battle_of_Oudenarde
+				</STRING>
+			</OBJECT>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>3.62</NUMBER>
+					<NUMBER>50.8796</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">N65645</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Malplaquet (1709)</STRING>
+				<STRING name="url">https://en.wikipedia.org/wiki/Battle_of_Malplaquet
+				</STRING>
+			</OBJECT>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>3.87639</NUMBER>
+					<NUMBER>50.336100000000009</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">N65667</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Dettingen (1743)</STRING>
+				<STRING name="url">https://en.wikipedia.org/wiki/Battle_of_Dettingen
+				</STRING>
+			</OBJECT>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>9.018333</NUMBER>
+					<NUMBER>50.048889</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">N65689</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Minden (1759)</STRING>
+				<STRING name="url">https://en.wikipedia.org/wiki/Battle_of_Minden
+				</STRING>
+			</OBJECT>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>8.9160539</NUMBER>
+					<NUMBER>52.2923549</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">N65711</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Belle Isle (1761)</STRING>
+				<STRING name="url">https://en.wikipedia.org/wiki/Capture_of_Belle_Île
+				</STRING>
+			</OBJECT>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-3.1668</NUMBER>
+					<NUMBER>47.3321</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">N65733</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Tournay (1794)</STRING>
+				<STRING name="url">https://en.wikipedia.org/wiki/Battle_of_Tournay_(1794)
+				</STRING>
+			</OBJECT>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>3.379139</NUMBER>
+					<NUMBER>50.6127324</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">N65755</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Barrosa (1811)</STRING>
+				<STRING name="url">https://en.wikipedia.org/wiki/Battle_of_Barrosa
+				</STRING>
+			</OBJECT>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-6.1765</NUMBER>
+					<NUMBER>36.3719</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">N65777</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Taku Forts (1860)</STRING>
+				<STRING name="url">https://en.wikipedia.org/wiki/Battle_of_Taku_Forts_(1860)
+				</STRING>
+			</OBJECT>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>117.7098707</NUMBER>
+					<NUMBER>38.9771158</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">N65799</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Pekin (1860)</STRING>
+				<STRING name="url">https://en.wikipedia.org/wiki/Battle_of_Palikaor
+				</STRING>
+			</OBJECT>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>116.61454358449269</NUMBER>
+					<NUMBER>39.906604445065909</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+	</ARRAY>
+	<OBJECT name="indexing">
+		<STRING name="@type">Dataset</STRING>
+		<STRING name="name">places</STRING>
+		<STRING name="description">A few places for testing purposes</STRING>
+		<STRING name="license">https://creativecommons.org/licenses/by/4.0/
+		</STRING>
+		<STRING name="identifier">places</STRING>
+		<STRING name="temporalCoverage">1066/2022</STRING>
+		<OBJECT name="spatialCoverage">
+			<STRING name="@type">GeoShape</STRING>
+			<STRING name="box">0.580101 0.00149 60.355 9.78667</STRING>
+			<OBJECT name="geo">
+				<STRING name="@type">GeoShape</STRING>
+				<STRING name="box">36.3719 3.1668 52.2923549 117.7098707</STRING>
+			</OBJECT>
+		</OBJECT>
+	</OBJECT>
+</OBJECT>
