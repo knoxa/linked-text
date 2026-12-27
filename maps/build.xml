@@ -13,7 +13,11 @@
 	</target>
 	
 	<target name="make-json">
-		<xslt in="doc.xml" out="test.json" style="D:\GitHub\cakes\src\cakes\transform\xml-json.xsl" force="true"/>
+		<xslt in="timeline.xml" out="timeline.json" style="D:\GitHub\cakes\src\cakes\transform\xml-json.xsl" force="true"/>
 	</target>
 	
+	<target name="timeline">
+		<xslt in="/C:/workspaces/development/HTML/zz.xml" out="temp.xml" style="xsl/timeline.xsl" force="true"/>
+	</target>
+
 </project>

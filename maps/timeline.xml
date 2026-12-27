@@ -1,0 +1,3332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OBJECT>
+	<STRING name="@id">Timeline</STRING>
+	<STRING name="type">FeatureCollection</STRING>
+	<STRING name="@context">https://w3id.org/locolligo/contexts/linkedplaces.jsonld
+	</STRING>
+	<ARRAY name="features">
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/merediths-own/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Meredith's</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1702
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The 37th Foot Regiment (later the 1st Battalion
+						The Hampshire Regiment) was formed on 13th February, 1702 by
+						Colonel Thomas Meredith.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Preview-Painting-of-Thomas-Meredith.jpg
+					</STRING>
+					<STRING name="title">Painting of Thomas Meredith</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-6.2603097</NUMBER>
+					<NUMBER>53.3498053</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/war-spanish-succession/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The War of the Spanish Succession</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1702
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The War of the Spanish Succession (1701–1714)
+						has been described as ‘the first world war of modern times’ with
+						major campaigns fought in Spain, Italy and Germany as well as at
+						sea.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Map-Europe-Preview.jpg
+					</STRING>
+					<STRING name="title">Map of Europe</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">War of the Spanish Succession</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/battle-blenheim-1704/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Battle of Blenheim</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1704
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The Battle of Blenheim fought on 13th August,
+						1704 was one of the turning points of the War of the Spanish
+						Succession (1701-14), saving Vienna from the Franco-Bavarian army
+						and preventing the collapse of the Grand Alliance.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/The-Battle-Blenheim.jpg
+					</STRING>
+					<STRING name="title">The Battle of Blenheim, 1704</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">War of the Spanish Succession</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10.6</NUMBER>
+					<NUMBER>48.645</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/battle-ramillies-1706/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Battle of Ramillies</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1706
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The Battle of Ramillies fought on May 23, 1706
+						was an overwhelming victory for the Grand Alliance forces of
+						England, Holland and Denmark over the army of King Louis XIV of
+						France during the war of the Spanish Succession (1701-14).
+					</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/The-Battle-of-Ramillies-Preview.jpg
+					</STRING>
+					<STRING name="title">The Battle of Ramillies, 1706</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">War of the Spanish Succession</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>4.9128</NUMBER>
+					<NUMBER>50.6386</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/battle-oudenarde-1708/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Battle of Oudenarde</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1708
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The Battle of Oudenarde (in present day
+						Belgium) was fought on 11th July 1708 between the Grand Alliance
+						forces of Britain, Holland and Austria on the one side and those
+						of King Louis XIV of France on the other during the War of the
+						Spanish Succession.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Preview-Oudenarde.jpg
+					</STRING>
+					<STRING name="title">The Battle of Oudenarde, 1708</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">War of the Spanish Succession</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>3.62</NUMBER>
+					<NUMBER>50.8796</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/the-battle-of-malplaquet/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Battle of Malplaquet</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1709
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The Duke of Marlborough’s fourth and final
+						victory of the War of the Spanish Succession came at the Battle of
+						Malplaquet, fought on 11th September 1709 between the forces of
+						the Grand Alliance and France.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Preview-The-Battle-of-Malplaquet.jpg
+					</STRING>
+					<STRING name="title">The Battle of Malplaquet, 1709</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">War of the Spanish Succession</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>3.87639</NUMBER>
+					<NUMBER>50.336</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/quebec-wrecked-st-lawrence-1711/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">To Quebec, wrecked in the St Lawrence</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1711
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">Tory hostility to Marlborough had centred on
+						his concentrating British energies in Flanders at the expense of
+						diversionary attacks on the French and their allies elsewhere in
+						the world. To that end the new Tory government dispatched five
+						regiments, among the Windress’, to North America in 1711 to help
+						the British colonists in the fight against their French neighbours
+						in Canada.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/To-Quebec-Preview.jpg
+					</STRING>
+					<STRING name="title">to-quebec-preview</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">War of the Spanish Succession</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-67.175</NUMBER>
+					<NUMBER>49.6375</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/battle-of-dettingen/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Battle of Dettingen</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1743
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">In 1740 Europe was engulfed by war once more
+						when France, Saxony, Prussia and Bavaria repudiated the Pragmatic
+						Sanction of 1713 by which the Austrian Emperor Charles VI had
+						attempted to secure the succession of his daughter Maria Theresa
+						to all his Habsburg lands. The War of the Austrian Succession
+						pitted these powers against Britain, Hanover and Austria.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Preview-Battle-of-Dettingen.jpg
+					</STRING>
+					<STRING name="title">preview-battle-of-dettingen</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">War of the Austrian Succession</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>9.018333</NUMBER>
+					<NUMBER>50.048889</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/battle-of-culloden/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Battle of Culloden</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1746
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">On 16th April 1746 the Jacobite Rebellion was
+						brought to an end at the battle between the Highland Army of
+						Prince Charles Stuart (Bonnie Prince Charlie) and the Royal Troops
+						of King George II. The Royal victory secured the House of Hanover
+						on the English throne. The 8,000 Royal troops were commanded by
+						the King’s son, William, Duke of Cumberland. His cousin, Prince
+						Charles, led the 7,000-strong Highland force.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Battle-of-Culloden-1746.jpg
+					</STRING>
+					<STRING name="title">Culloden</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Jacobite rising of 1745</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-4.0957110</NUMBER>
+					<NUMBER>57.4777898</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/formation-of-the-237th/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Formation of the 2/37th</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1756
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">In early 1756, as Britain’s relations with
+						France continued to be strained, the army was authorised to raise
+						ten new regiments. As part of this expansion, the 37th provided
+						men to Brudenell’s, then numbered 53rd, which became the 51st
+						Regiment (K.O.Y.L.I.). ‘Brudenell’s’ were to fight alongside the
+						37th in the Westphalia campaign and to share with them the laurels
+						of Minden..</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Formation-of-the-237th-1756.jpg
+					</STRING>
+					<STRING name="title">formation 23rd</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/formation-north-south-hampshire-militia/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Formation of the North and South Hampshire
+					Militia</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1757
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">A convenient marker point to positively
+						identify the County’s (Southampton) Militia was the Militia Act of
+						Charles II in 1661 which acknowledged emphatically the King’s sole
+						right to control the Militia – this act provided for the levying
+						of the Militia by the Lords Lieutenant and for its organisation by
+						Companies and Regiments.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Hat.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/formation-67th-foot/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Formation of the 67th Foot</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1758
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">On 21st April 1758 the 2nd battalions were
+						separated from their original corps and numbered as separate units
+						from the 61st onwards. The 2/20th became the 67th with Wolfe as
+						its first Colonel. The new regiment’s officers all came from the
+						20th and most had only recently been promoted or commissioned.
+					</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Formation-of-the-67th-Foot-Preview.jpg
+					</STRING>
+					<STRING name="title">Formation of the 67th Foot</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/battle-of-minden/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Battle of Minden</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1759
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">Throughout the Seven Years War, 1759 was
+						heralded as the ‘Year of Victories’; Britain, Prussia and Portugal
+						were allied against France, Austria, Russia, Sweden and Poland.
+						The Battle of Minden was to be the first time that dismounted
+						infantry had ever beaten massed bands of cavalry.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Battle-of-Minden.jpg
+					</STRING>
+					<STRING name="title">battle-of-minden</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Seven Years War</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>8.91853</NUMBER>
+					<NUMBER>52.318937</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/capture-belle-isle/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Capture of Belle Isle</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1761
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The capture of the French island of Belle Isle,
+						20 miles off the Brittany coast, was a joint naval/army expedition
+						during the Seven Years War. The war had begun in 1756 following
+						clashes in North America before the focus switched to Europe, with
+						France seizing the island of Minorca while Britain, encouraged by
+						the Southern Secretary William Pitt, launched a series of naval
+						attacks on the French coast, including the Raid on Rochefort
+						(1757) and the Raid on Cherbourg (1758).</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Capture-of-Belle-Isle.jpg
+					</STRING>
+					<STRING name="title">capture-of-belle-isle</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Seven Years War</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-3.1668</NUMBER>
+					<NUMBER>47.3321</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/death-thomas-thetcher/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Death of Thomas Thetcher</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1764
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">To members of Alcoholics Anonymous (AA) the
+						name Thomas Thetcher, a grenadier in the North Regiment of the
+						Hants Militia, is synonymous with the foundation of their
+						organisation. But the curious link between Thetcher’s grave in the
+						churchyard of Winchester Cathedral and AA is less well known to
+						the wider public.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Death-of-Thomas-Thetcher.jpg
+					</STRING>
+					<STRING name="title">death-of-thomas-thetcher</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-1.3149839</NUMBER>
+					<NUMBER>51.0612513</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/american-war-independence/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">American War of Independence</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1776
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The Treaty of Paris of 1763 which ended the
+						Seven Years War left Britain in control of Canada and the 13
+						American colonies. Politically and culturally, Britain and the
+						colonies seemed very close, but the picture changed rapidly in the
+						1770s. Several reasons lay behind this.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/War-of-Independence.jpg
+					</STRING>
+					<STRING name="title">war-of-independence</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">American War of Independence</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/37th-foot-america-1775-1783/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The 37th Foot in America</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1776
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The 37th were ordered out to America in
+						November 1775 as part of a substantial British force. The
+						477-strong regiment included 20 men from Brunswick and Hesse,
+						these German states supplying some 2,000 soldiers for the
+						expedition.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/The-37th-Foot-in-America1775.jpg
+					</STRING>
+					<STRING name="title">the-37th-foot-in-america1775</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">American War of Independence</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/37th-foot-67th-foot-become-north-south-hampshire-regiments/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The 37th Foot and 67th Foot become the North and
+					South Hampshire Regiment</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1782
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">On 31st August 1782 British army regiments were
+						directed to assume county titles and to start building up
+						recruiting connections within their counties. This was the result
+						of measures taken during the war with America to encourage
+						recruiting.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/North-and-South-Hampshire-Regiments-Snow.jpg
+					</STRING>
+					<STRING name="title">north-and-south-hampshire-regiments</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/court-martial-captain-robert-hedges/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Court Martial of Captain Robert Hedges
+				</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1786
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The Court Martial of Captain Robert Hedges, of
+						the 67th Regiment, took place in St John’s, Antigua, between 30th
+						January and 13th March 1786. Two charges were brought against
+						Hodges by his commanding officer, Major Browne.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Court-Martial-Captain-Robert-Hedges.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-61.8467720</NUMBER>
+					<NUMBER>17.1274104</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/raising-of-the-267th/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Raising of the 2/67th</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1803
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The 2/67th was formed under the Army of Reserve
+						Act of July 1803 to counter the renewed threat from Napoleonic
+						France. The Act allowed 50,000 troops to be raised and formed into
+						2nd battalions of existing regiments.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Raising-of-the-67th.jpg
+					</STRING>
+					<STRING name="title">raising-of-the-67th</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/67th-moves-india-1805/#calcutta
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The 67th moves to India</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1805
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">In April 1805 the 67th was selected for service
+						in India, where several regiments were overdue relief.  It was to
+						remain on the sub-continent until 1826 and earn the nickname ‘The
+						Tigers’.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/The-67th-moves-to-India-1805.jpg
+					</STRING>
+					<STRING name="title">India 67th</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>88.3377644</NUMBER>
+					<NUMBER>22.5587655</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/67th-moves-india-1805/#dinapore
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The 67th moves to India</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1805
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">In April 1805 the 67th was selected for service
+						in India, where several regiments were overdue relief.  It was to
+						remain on the sub-continent until 1826 and earn the nickname ‘The
+						Tigers’.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/The-67th-moves-to-India-1805.jpg
+					</STRING>
+					<STRING name="title">India 67th</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>85.0414249</NUMBER>
+					<NUMBER>25.6241415</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/67th-moves-india-1805/#cawnapore
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The 67th moves to India</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1805
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">In April 1805 the 67th was selected for service
+						in India, where several regiments were overdue relief.  It was to
+						remain on the sub-continent until 1826 and earn the nickname ‘The
+						Tigers’.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/The-67th-moves-to-India-1805.jpg
+					</STRING>
+					<STRING name="title">India 67th</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>80.3318736</NUMBER>
+					<NUMBER>26.4499230</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/67th-moves-india-1805/#meerut
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The 67th moves to India</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1805
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">In April 1805 the 67th was selected for service
+						in India, where several regiments were overdue relief.  It was to
+						remain on the sub-continent until 1826 and earn the nickname ‘The
+						Tigers’.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/The-67th-moves-to-India-1805.jpg
+					</STRING>
+					<STRING name="title">India 67th</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>77.7064137</NUMBER>
+					<NUMBER>28.9844618</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/267th-cadiz-barossa/#cadiz
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The 2/67th at Cadiz and Barossa</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1810
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">Six companies of the 2/67th under Lieutenant
+						Colonel William Prevost arrived at Cadiz in December 1810 (four
+						companies remained in England) to find the garrison besieged by a
+						powerful French army.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Cadiz-and-Barossa.jpg
+					</STRING>
+					<STRING name="title">2/67th under Lieutenant Colonel William Prevost
+					</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-6.1659829</NUMBER>
+					<NUMBER>36.3452336</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/267th-cadiz-barossa/#barossa
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The 2/67th at Cadiz and Barossa</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1810
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">Six companies of the 2/67th under Lieutenant
+						Colonel William Prevost arrived at Cadiz in December 1810 (four
+						companies remained in England) to find the garrison besieged by a
+						powerful French army.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Cadiz-and-Barossa.jpg
+					</STRING>
+					<STRING name="title">2/67th under Lieutenant Colonel William Prevost
+					</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-6.1777505</NUMBER>
+					<NUMBER>36.3446998</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/capture-assighur-67th/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Capture of Assighur by the 67th</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1819
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The capture of the formidable fortress of
+						Assighur, the ‘Gibraltar of the East’, came at the end of the
+						campaigns against the Pindaris and Mahrattas in India between 1817
+						and 1819.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Delhi-Fort-thumbnail.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>76.2927200</NUMBER>
+					<NUMBER>21.4718130</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/royal-bengal-tiger-regimental-colours-1826/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The 67th return to England after 21 years and
+					authorisation to carry the Royal Bengal Tiger on the Regimental
+					Colours</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1826
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">In February 1826, after spells in Sholapore and
+						Poona, the regiment was sent to Rangoon to reinforce British
+						troops engaged in the Burmese war.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Powney_thumbnail.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>96.1735260</NUMBER>
+					<NUMBER>16.8409390</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/ireland-barbados-british-guyana-1833-39/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Ireland, Barbados and British Guyana</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1833
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">In February 1833 the service companies moved
+						from Gibraltar to Barbados where they arrived on 29th March. In
+						the autumn two companies were detached to Grenada, a third
+						following in January 1834.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Ireland-Barbados-and-British-Guyana.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/37th-indian-mutiny-1857-1859/#barrackpore
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The 37th and the Indian Mutiny</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1857
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The Indian Mutiny was a rebellion against the
+						rule of the British East India Company that ran from May 1857 to
+						July 1859.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Preview-mutiny-medal.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>88.3515562</NUMBER>
+					<NUMBER>22.7661170</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/formation-hampshire-rifle-volunteers-administrative-battalions/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Formation of the Hampshire Rifle Volunteers and
+					the Administrative Battalions</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1859
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The war scare of 1859 brought a sudden
+						realisation to the country that its defences were inadequate, and
+						public opinion was so aroused that the government agreed to the
+						Volunteer Corps, disbanded in 1814, being reformed.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Preview-Administrative-Battalions.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/67th-regt-assault-taku-forts-china/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Taku Forts</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1860
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The 67th (South Hampshire) Regiment who had
+						been called in as reinforcements for the assault on the Taku Forts
+						from behind, to avoid a defeat as had been seen the previous year,
+						and by the end of the battle were to have won four Victoria
+						Crosses.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2017/01/Taku-Thumbnail.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>117.7098707</NUMBER>
+					<NUMBER>38.9771158</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/67th-yokohama-japan/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The 67th in Yokohama, Japan</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1864
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The detachment of the 67th took no part in this
+						action, instead remaining at Yokohama until December 1864. Its
+						presence there had a salutary and sobering effect on the
+						anti-foreign faction.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Yokohama.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>139.6379639</NUMBER>
+					<NUMBER>35.4436739</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/67th-burma-1872-75/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The 67th in Burma</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1872
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The 67th had been home for six years when, in
+						September 1872, it received orders to move to Burma. Eight
+						companies under the command of Lieutenant Colonel Frederick Jebb
+						embarked the troopship HMS Malabar at Portsmouth, while two
+						remained at Shorncliffe as a depot.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Burma.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/67th-regiment-second-afghan-war-1878-80/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The 67th Regiment and the Second Afghan War
+				</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1878
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">On 20th November 1878 three British forces
+						invaded Afghanistan from India. Afghan resistance was mixed but
+						eventually overcome and in May 1879 (following the death of Sher
+						Ali) the two sides signed a treaty at Gundamuk which allowed the
+						British to take the Khyber Pass and the Kurum Valley and to
+						establish a mission in Kabul.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Afgan.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/37th-67th-united-hampshire-regiment-1881/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The 37th and 67th united as the Hampshire
+					Regiment</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1881
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The Hampshire Regiment – an amalgamation of the
+						37th and 67th – was created under the Childers scheme following
+						the earlier Cardwell reforms, which had allowed soldiers to join
+						their local regiment. Significant alterations in establishment
+						accompanied the 1881 reorganisation. Battalions now had two
+						Lieutenant Colonels, three or four Majors, four or five Captains,
+						16 subalterns, an Adjutant and a Quartermaster.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Hampshire.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/king-theebaw-third-anglo-burmese-war-1885-1890/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">King Theebaw and the Third Anglo Burmese War
+				</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1885
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">In October 1884 the French declared that they
+						would be happy to share Burma with the British, this was not
+						acceptable to the British who issued the Burmese an ultimatum
+						about the teak logging rights. This was to the effect that the
+						Burmese should compensate the British for losses and that the King
+						would have to accept an ambassador and occupying troops.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-King.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/death-lieutenant-colonel-edward-h-le-marchant-1899/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Death of Lieutenant Colonel Edward H Le Marchant
+				</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1899
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">On 23rd March, the Battalion commander,
+						Lieutenant Colonel Edward Henry Le Marchant, was shot dead by a
+						ghazi.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Marchant.jpg
+					</STRING>
+					<STRING name="title">Lieutenant Colonel Edward Henry Le Marchant</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>71.5188619</NUMBER>
+					<NUMBER>34.0083374</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/2nd-hampshire-boer-war-1899-1902/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The 2nd Hampshire and the Boer War</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1899
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The Boer War of 1899-1902 was preceded by more
+						than a century of conflict between the Boers (Dutch settlers) and
+						the British Empire.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Boer.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Boer War of 1899-1902</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>28.0337</NUMBER>
+					<NUMBER>-26.2056</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/barberton-rail-crash-1902/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Barberton Rail Crash</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1902
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">On the 24th March 1902, orders were received
+						for the 2nd Hampshire, then quartered at Barberton, to proceed to
+						Johannesburg.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Barbeton-thumbnail.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Boer War of 1899-1902</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>31.049886</NUMBER>
+					<NUMBER>-25.76238</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/aden-and-somaliland/#aden
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Aden and Somaliland</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1903
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">In an attempt to protect the route to India,
+						1st Hampshire were deployed to Aden and Somaliland to police the
+						entrance to the Suez Canal</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Aden-and-Somaliland-thumbnail.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>45.0175921</NUMBER>
+					<NUMBER>12.7906378</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/aden-and-somaliland/#somaliland
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Aden and Somaliland</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1903
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">In an attempt to protect the route to India,
+						1st Hampshire were deployed to Aden and Somaliland to police the
+						entrance to the Suez Canal</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Aden-and-Somaliland-thumbnail.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>45.2993862</NUMBER>
+					<NUMBER>9.9869867</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/formation-territorial-force/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Formation of the Territorial Force</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1908
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The Territorial Force (TF), which existed from
+						1908 to 1920, was the volunteer reserve element of the British
+						Army. It was created under the Territorial and Reserve Forces Act
+						of 1907, brought in by the Secretary of State for War Richard
+						Haldane.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/TF-4th-Bn-Thumbnail.2.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/outbreak-first-world-war/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Outbreak of the First World War</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1914
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">War was declared on 4th August and on 23rd
+						August 1st Hampshire deployed to France and fought its first
+						battle at Le Cateau on 26th August.  3 days later the Commanding
+						Officer Lt Col SCF Jackson was captured and spent the rest of the
+						War in captivity.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/1914-Thumbnail.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>3.42</NUMBER>
+					<NUMBER>50.07</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/india-1914/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Territorial Battalions deploy to India
+				</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1914
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">At the outbreak of the First World War much of
+						the British Regular Army was stationed in India and needed to be
+						replaced by Territorials from Britain. India was known as ‘the
+						Jewel in the Crown’ due to its colonial and trading importance and
+						needed to be protected at all costs.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-India.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/1st-hampshire-marne-aisne/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Battles of the Marne and the Aisne</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1914
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">After the retreat from Le Cateau, southwards
+						towards Paris, 1st Hampshire then took part in the Allied
+						counter-offences on the Marne and Aisne rivers.  These battles
+						effectively ended Germany’s hopes for a swift victory on the
+						Western Front.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Bucy-Le-Long-Thumbnail.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/defence-ploegsteert-wood/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Defence of Ploegsteert Wood by 1st Hampshire
+				</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1914
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">Towards the end of 1914, the momentum of the
+						German advance was coming to an end and 1st Hampshire found
+						themselves at Ploegsteert Wood (known as Plugstreet Wood) just to
+						the south of Ypres, where they held the position against sizeable
+						odds. Here Lieutenant William Trimmer was killed while gallantly
+						leading his platoon when it was overrun.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Plugstreet-Thumbnail.3.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>2.9004174</NUMBER>
+					<NUMBER>50.7371653</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/the-dardanelles-1915/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Dardanelles</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1915
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">During 1915 the Navy were ordered to create an
+						opening to the Black Sea, capture Constantinople and provide a
+						supply route to Russia via the Port of Odessa and also go ‘around
+						the back’ of the German positions on the Western Front.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Clyde.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/second-battle-ypres-april-june-1915/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Second Battle of Ypres</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1915
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">Second Ypres lasted from April to June 1915 and
+						is best remembered for the first use of gas by the Germans in WW1
+					</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/2nd-Ypres-Thumbnail.sized_.5.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/mesopotamia-1915/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Mesopotamia</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1915
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The campaign in Mesopotamia, which is now
+						modern day Iraq, was fought primarily between the British Empire
+						and the Ottoman Empire in late 1915, and into 1916.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Mespot.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War I</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>45.8160</NUMBER>
+					<NUMBER>32.5165</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/salonika-1915/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Salonika</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1915
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">In October 1915 English and French forces
+						landed in Salonika, a Greek port. These troops had been sent to
+						provide military assistance to the Serbians following an attack by
+						Austro-Hungarian and Bulgarian troops.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-White-Tower.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War I</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>22.7793</NUMBER>
+					<NUMBER>41.0463</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/the-somme-1916/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Somme</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1916
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">For several months, the Germans had been
+						attacking the French at Verdun who were suffering heavy losses. To
+						ease the pressure, the British agreed to attack the Germans north
+						of Verdun in order to draw some Germans away from the French. The
+						Campaign which was to last from 1st July to 18th November involved
+						5 Hampshire Battalions and cost around 1,300 Hampshire Regiment
+						lives.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Hampshire-1.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War I</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War I</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>2.2707</NUMBER>
+					<NUMBER>49.9145</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/arras-1917/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Arras</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1917
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">Between 9th April and 16th May 1917 the British
+						attacked German army defences near Arras in France in a plan to
+						engage them on open ground.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-aaray.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War I</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>2.7775350</NUMBER>
+					<NUMBER>50.2910020</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/3rd-ypres-1917/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">3rd Ypres</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1917
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The Third Ypres, from July to November 1917 was
+						also known ‘Passchendaele’ and was an Allied assault on German
+						lines in Flanders whose aim was to break-through German defences
+						and destroy German submarine bases on the Belgian coast; it failed
+						to achieve this.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/3rd-Ypres.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War I</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/palestine-1917/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Palestine</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1917
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">8th  Hampshire reached El Arish, on the
+						coastline of Egypt, February 25th 1917. The Fifty-Fourth Division
+						was left at Gaza, meaning the 8th Hampshires remained in Gaza,
+						while the 2/4th and 2/5th Hampshire took part in further
+						operations.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Palestine.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War I</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/aden-1917/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Aden</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1917
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">In 1918, the 1st/7th Hampshire reached Aden,
+						where they helped to defuse part of the ‘local war’ between the
+						Turks and troops in Aden, which had been happening since 1915,
+						since Turkey had entered the War.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Aden.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>45.0175921</NUMBER>
+					<NUMBER>12.7906378</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/persia-1918/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Persia</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1918
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">In January 1918, the 1/4th Hampshire entered
+						into Persia to support the White Russians and in order to secure
+						the oil wells in Baku, or at least deny them from the enemy.
+					</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Persia.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/final-advance-western-front-1918/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Final Advance: Western Front - Background
+				</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1918
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The period 8th August – 11th November 1918,
+						commonly known as the ‘Final Advance’ or the ‘Hundred Days’
+					</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Advance.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War I</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/final-advance-phase-one/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Final Advance - Phase One</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1918
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The Elimination of the Salients: 8th August –
+						14th September 1918</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Final-100-Days.Thumbnail-520x434.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>2.9068060</NUMBER>
+					<NUMBER>50.1488620</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/final-advance-phase-two/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Final Advance - Phase Two </STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1918
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">Breaking the Hindenburg Line and the Advance to
+						Victory:</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Final-100-Days.Thumbnail-520x434.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/2nd-battalion-russia-1918/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">2nd Hampshire in Russia</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1919
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">Demobilisation started in the last days of
+						1918. As part of this the 2nd Hampshire were being detailed for
+						reduction to cadre, a small group of people specially trained for
+						a particular purpose.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Russia.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>40.7437286</NUMBER>
+					<NUMBER>64.3025538</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/19th-battalion-russia-1919/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">1/9th Hampshire in Russia</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1919
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">By the end of 1918, having spent most of the
+						war in India, comprising of 32 officers and 945 other ranks, with
+						the commanding officer Lt Col Robert Johnson they were sent as
+						reinforcements for the British in Russia.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Train.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/irish-war-independence-1919/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Irish War of Independence</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1919
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The Irish Republican Party on 21st January 1919
+						declared independence from Great Britain.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Youghal.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-8.4756035</NUMBER>
+					<NUMBER>51.8985143</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/1st-hampshire-turkey-egypt-1920-25/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">1st Hampshire in Turkey and Egypt 1920 - 1925
+				</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1920
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">On 30th March 1920, having been back in England
+						for less than a year, 1st Hampshire left England and sailed for
+						Constantinople in Turkey to join the Army of the Black Sea.
+					</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Cairo-Thumbnail.sized_.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/palestine-1936/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Palestine</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1936
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">Following the end of World War One and the
+						Versailles Peace Treaty, Britain was responsible for the mandate
+						of Palestine.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Palestine-Thumbnail.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/training-home-1939/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Training at Home</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1939
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">On 1st Aril 1939 the order was given to double
+						the size of the Territorial Army.  The 4th Hampshire became the
+						1/4th in central Hampshire and the 2/4th in the north of the
+						county.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Training.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-1.2168</NUMBER>
+					<NUMBER>51.0895</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/dunkirk-1939-1940/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Dunkirk</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1939
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The 2nd Hampshire left for France as part of
+						the 1st Division which formed a major part of the British
+						Expeditionary Force.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Leaflet.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War II</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>2.4051191</NUMBER>
+					<NUMBER>51.0518782</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/11th-royal-militia-island-jersey-battalion-1940/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">11th (Royal Militia Island of Jersey) Battalion
+				</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1940
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">On 21st June 1940 SS Hodder arrived in
+						Southampton Water, carrying 11 Officers and 193 Other Ranks of the
+						Royal Jersey Militia.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Jersey-Badge.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War II</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-1.3967483</NUMBER>
+					<NUMBER>50.8960298</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/siege-malta-1941-1942/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Siege of Malta</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1941
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">On 21st February the 1st Hampshire left Egypt
+						for Malta to be part of the Malta Infantry Brigade, serving with
+						2nd Devons and 1st Dorsets.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Malta.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War II</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>14.3754160</NUMBER>
+					<NUMBER>35.9374960</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/the-north-africa-campaign/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The North Africa Campaign</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1940-43
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The North Africa Campaign was fought from 10
+						June 1040 to 13 May 1943, with the Hampshire Regiment taking part
+						in the latter stages of the campaign from 1942-43.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2022/10/WW2-German-Afrika-Corps-cap-and-sand-goggles-11x14cm-520x434.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War II</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/battle-tebourba-gap-1942/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Battle of Tebourba Gap</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1942
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">2nd Hampshire sailed for North Africa on 11th
+						November 1942, arriving in Algiers on 21st.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-teb.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War II</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>9.8898798</NUMBER>
+					<NUMBER>36.8277252</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/battle-sidi-nsir-tunisia-26th-february-1943/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Battle of Sidi Nsir, Tunisia</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1943
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The 128th Brigade as part of 46th Division,
+						left UK for North Africa on 6th January to reinforce the meagre
+						and tired 1st Army.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-sidi.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War II</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>9.4444003</NUMBER>
+					<NUMBER>36.8957377</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/sicily-july-august-1943/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Invasion of Sicily</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1943
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The Invasion of Sicily meant that Hitler had to
+						divert troops from the Eastern Front to Italy as the threat to
+						mainland Europe was now imminent.  Following the success of this
+						operation and the assault landings at the toe of Italy 1st
+						Hampshire were to go home to England for the first time since
+						1920.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Sicily-Thumbnail.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War II</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>14.6587821</NUMBER>
+					<NUMBER>37.3979297</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/salerno-landings-9th-september-1943/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Salerno Landings</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1943
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">Having defeated the Germans in Sicily, it was
+						now time for the Allies to turn their attention to Italy. Within
+						24 hours of landing at Salerno the Italians surrendered.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Salerno-Thumbnail.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War II</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>14.7743583</NUMBER>
+					<NUMBER>40.6813313</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/the-italian-campaign-after-salerno/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Italy Campaign after Salerno</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1943
+					- 1944</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">Once the area around Salerno had been secured,
+						the Allies began the slow and arduous task of moving up the length
+						of Italy with the 2nd, 1/4th and 5th Battalions in 128 (Hampshire
+						Brigade) and the 2/4th who were in 28 Infantry Brigade.  During
+						this time, Hampshire soldiers won 2 Victoria Crosses and numerous
+						other awards.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Cassino-thumbnail.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War II</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/d-day-1944/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">D Day</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1944
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">When the 1st Hampshire left its sealed camp in
+						the New Forest on 31st May 1944 bound for the port of Southampton,
+						it was with the purpose of assaulting the enemy’s defences at
+						Arromanches for ‘Operation Overlord’.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/PreviewD.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War II</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/story-fritz-dog-1944/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Story of Fritz the Dog</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1944
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">Fritz was a German military Pyrrenean Mountain
+						Dog captured by Captain Cecil Thomas DSO and his platoon during
+						the D Day Landings on 6th June 1944.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/PreviewFits.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War II</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/7th-battalion-north-west-europe/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">7th Hampshire in North West Europe</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1944
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">After landing on 22th June 1944, 7th Hampshire
+						would go on to fight bitter battles in Normandy before crossing
+						the River Seine at the end of August.  Next they took part in
+						Operation Market Garden in Holland before entering Germany,
+						celebrating VE Day near Bremerhaven.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/7th-Bn-Thumbnail.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War II</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/palestine-1944/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Palestine</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1946
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">Instead of peace in Palestine, the conclusion
+						of World War II brought renewed troubles to the area and once
+						again there was a need for the county regiment to maintain
+						internal security.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/PreviewPalestine.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War II</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>34.3088</NUMBER>
+					<NUMBER>31.3547</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/territorial-battalions-post-war-1946/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Territorial Battalions Post War</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1946
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The end of the War in Europe saw 128 Brigade
+						with the 1/4th and 5th Hampshire going into Austria to guard the
+						Austrian/Yugoslav border, to keep the peace and deal with the many
+						displaced persons.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/PreviewChina.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>10</NUMBER>
+					<NUMBER>60</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/malaya-1954-56/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Malaya</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1954
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">A State of Emergency was declared in Malaya 18
+						June 1948 following attacks on planters by Malay Chinese
+						Terrorists.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/PreviewMala.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>101.6840589</NUMBER>
+					<NUMBER>3.1319197</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/ulu-langat-operation-1955/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Ulu Langat Operation</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1955
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">This is the story of an action fought near the
+						village of Ulu Langat in Selangor, Malaya resulting in the killing
+						of 11 Communist Terrorists (CTs) and the capture of a twelfth.
+					</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/PreviewUlu.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>101.8159546</NUMBER>
+					<NUMBER>3.1132958</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/the-caribbean-1960/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Caribbean</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1960
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">On 3rd February 1960 1st Royal Hampshire sailed
+						from Southampton on HMT Dunera for the West Indies.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/PreviewCarribean.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-74.9676365</NUMBER>
+					<NUMBER>14.5401107</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/borneo-january-october-1966/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Borneo</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1966
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The Indonesian–Malaysian Confrontation during
+						1963–1966 was an undeclared ‘limited’ war aimed against the new
+						Malaysian Federation by Indonesia.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/PreviewBorneo.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>114.5548495</NUMBER>
+					<NUMBER>0.9618834</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/un-tour-cyprus-1968/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">UN Tour of Cyprus</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1968
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The 1st Battalion formed part of the
+						multinational United Nations Force in Cyprus (UNIFCYP) from
+						October 1968 to March 1969.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/PreviewCyprus.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>33.4298590</NUMBER>
+					<NUMBER>35.1264130</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/cold-war-1947/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Cold War</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1947
+					- 1989</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">Between 1947 and 1991 The Cold War was a
+						sustained state of political and military tension between powers
+						in the Western Bloc, dominated by the USA with NATO among its
+						allies, and the Eastern Bloc, dominated by the Soviet Union along
+						with the Warsaw Pact.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-cold.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Cold War</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>7.6261347</NUMBER>
+					<NUMBER>51.9606649</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/northern-ireland/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Northern Ireland</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1969
+					- 1991</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The ‘Troubles’ in Northern Ireland last from
+						1968 until 1998 following the Good Friday Agreement. Up to our
+						amalgamation in 1992 The Royal Hampshire Regiment completed either
+						tours of the Province, two of which were residential, i.e. our
+						families came too.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Northern-Ireland-Thumbnail.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">The Troubles</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-6.827</NUMBER>
+					<NUMBER>54.617</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/londonderry-1979/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Londonderry Roulement Tour</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1979
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The 4th Roulement Tour of Northern Ireland
+						(unaccompanied) that 1st Royal Hampshire was to undertake was in
+						the City Centre of Londonderry; the place where ‘the Troubles’ had
+						first started in 1969.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2017/01/Londonderry-Sangar-thumbnail-500x434.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">The Troubles</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-7.3101359</NUMBER>
+					<NUMBER>54.9964705</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/fermanagh-1982/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Fermanagh Roulement Tour</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1982
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The 5th unaccompanied tour of Northern Ireland
+						for 1st Royal Hampshire began in January 1982</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Fermanagh-Thumbnail-500x434.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">The Troubles</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-7.6311759</NUMBER>
+					<NUMBER>54.3439375</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/falkland-islands-tour/#fi
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Falkland Islands and South Georgia</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1982
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">With the Falklands Conflict being over in the
+						summer of 1982, 1st Royal Hampshire who had not long returned from
+						a tour of Fermanagh found themselves being sent to the Falklands
+						for a 6 month tour as Garrison Battalion with responsibility for
+						South Georgia as well.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Falklands-Thumbnail.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Falklands War</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-59.5236130</NUMBER>
+					<NUMBER>-51.7962530</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/falkland-islands-tour/#sg
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Falkland Islands and South Georgia</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1982
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">With the Falklands Conflict being over in the
+						summer of 1982, 1st Royal Hampshire who had not long returned from
+						a tour of Fermanagh found themselves being sent to the Falklands
+						for a 6 month tour as Garrison Battalion with responsibility for
+						South Georgia as well.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Falklands-Thumbnail.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Falklands War</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-36.5879090</NUMBER>
+					<NUMBER>-54.4295790</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/amalgamation-queens-regiment/
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Amalgamation with The Queen's Regiment</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1992
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">As a consequence of the end of the Cold
+						War, the Government saw an opportunity to reduce the size of the
+						British Armed Forces, this was carried out under the Study
+						entitled ‘Options for Change’. On 9th September The Royal
+						Hampshire Regiment amalgamated after 290 years of existence, with
+						The Queen’s Regiment to form The Princess of Wales’s Royal
+						Regiment (Queen’s and Royal Hampshires).</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Tiger.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-1.3182489</NUMBER>
+					<NUMBER>51.0616605</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+	</ARRAY>
+</OBJECT>
