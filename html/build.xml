@@ -8,6 +8,10 @@
 		Presenting the results of NLP as HTML.
 	</description>
 	
+	<target name="prepare">
+		<xslt in="/D:/GitHub/history/events/rhants/eventdiary.xhtml" out="${temp}/input.html" style="xsl/prepare.xsl" force="true"/>
+	</target>
+	
 	<target name="parse-tree">
 		<xslt in="${temp}/parsed.xml" out="${temp}/results.html" style="xsl/nlp-html.xsl" force="true"/>
 	</target>
