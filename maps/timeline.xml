@@ -29,6 +29,12 @@
 					<STRING name="title">Painting of Thomas Meredith</STRING>
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">18th Century</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
@@ -71,8 +77,8 @@
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>5.3</NUMBER>
+					<NUMBER>52.14</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -390,13 +396,13 @@
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>-2.149</NUMBER>
+					<NUMBER>52.457</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
 		<OBJECT>
-			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/formation-north-south-hampshire-militia/
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/formation-north-south-hampshire-militia/#winchester
 			</STRING>
 			<STRING name="type">Feature</STRING>
 			<OBJECT name="properties">
@@ -426,8 +432,44 @@
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>-1.3101420</NUMBER>
+					<NUMBER>51.0597710</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/formation-north-south-hampshire-militia/#southampton
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Formation of the North and South Hampshire
+					Militia</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1757
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">A convenient marker point to positively
+						identify the County’s (Southampton) Militia was the Militia Act of
+						Charles II in 1661 which acknowledged emphatically the King’s sole
+						right to control the Militia – this act provided for the levying
+						of the Militia by the Lords Lieutenant and for its organisation by
+						Companies and Regiments.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Hat.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-1.4049018</NUMBER>
+					<NUMBER>50.9105468</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -461,8 +503,8 @@
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>-2.163</NUMBER>
+					<NUMBER>50.860</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -619,8 +661,8 @@
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>-71.3489484</NUMBER>
+					<NUMBER>42.4603719</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -659,8 +701,8 @@
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>-74.0059728</NUMBER>
+					<NUMBER>40.7127753</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -694,8 +736,8 @@
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>-1.3183472</NUMBER>
+					<NUMBER>51.0617007</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -761,8 +803,8 @@
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>-2.5894900</NUMBER>
+					<NUMBER>49.4481982</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -789,6 +831,12 @@
 					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/The-67th-moves-to-India-1805.jpg
 					</STRING>
 					<STRING name="title">India 67th</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">19th Century</STRING>
 				</OBJECT>
 			</ARRAY>
 			<OBJECT name="geometry">
@@ -824,6 +872,12 @@
 					<STRING name="title">India 67th</STRING>
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">19th Century</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
@@ -855,6 +909,12 @@
 					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/The-67th-moves-to-India-1805.jpg
 					</STRING>
 					<STRING name="title">India 67th</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">19th Century</STRING>
 				</OBJECT>
 			</ARRAY>
 			<OBJECT name="geometry">
@@ -890,45 +950,17 @@
 					<STRING name="title">India 67th</STRING>
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">19th Century</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
 					<NUMBER>77.7064137</NUMBER>
 					<NUMBER>28.9844618</NUMBER>
-				</ARRAY>
-			</OBJECT>
-		</OBJECT>
-		<OBJECT>
-			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/267th-cadiz-barossa/#cadiz
-			</STRING>
-			<STRING name="type">Feature</STRING>
-			<OBJECT name="properties">
-				<STRING name="title">The 2/67th at Cadiz and Barossa</STRING>
-				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1810
-				</STRING>
-			</OBJECT>
-			<ARRAY name="descriptions">
-				<OBJECT>
-					<STRING name="lang">en</STRING>
-					<STRING name="value">Six companies of the 2/67th under Lieutenant
-						Colonel William Prevost arrived at Cadiz in December 1810 (four
-						companies remained in England) to find the garrison besieged by a
-						powerful French army.</STRING>
-				</OBJECT>
-			</ARRAY>
-			<ARRAY name="depictions">
-				<OBJECT>
-					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Cadiz-and-Barossa.jpg
-					</STRING>
-					<STRING name="title">2/67th under Lieutenant Colonel William Prevost
-					</STRING>
-				</OBJECT>
-			</ARRAY>
-			<OBJECT name="geometry">
-				<STRING name="type">Point</STRING>
-				<ARRAY name="coordinates">
-					<NUMBER>-6.1659829</NUMBER>
-					<NUMBER>36.3452336</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -958,11 +990,57 @@
 					</STRING>
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Peninsula War</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>-6.1777505</NUMBER>
-					<NUMBER>36.3446998</NUMBER>
+					<NUMBER>-6.1659829</NUMBER>
+					<NUMBER>36.3452336</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/267th-cadiz-barossa/#cadiz
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The 2/67th at Cadiz and Barossa</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1810
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">Six companies of the 2/67th under Lieutenant
+						Colonel William Prevost arrived at Cadiz in December 1810 (four
+						companies remained in England) to find the garrison besieged by a
+						powerful French army.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Cadiz-and-Barossa.jpg
+					</STRING>
+					<STRING name="title">2/67th under Lieutenant Colonel William Prevost
+					</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Peninsula War</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-6.2804565</NUMBER>
+					<NUMBER>36.5210142</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -989,6 +1067,12 @@
 					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Delhi-Fort-thumbnail.jpg
 					</STRING>
 					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Third Anglo-Maratha War</STRING>
 				</OBJECT>
 			</ARRAY>
 			<OBJECT name="geometry">
@@ -1025,6 +1109,12 @@
 					<STRING name="title" />
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">19th Century</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
@@ -1034,7 +1124,46 @@
 			</OBJECT>
 		</OBJECT>
 		<OBJECT>
-			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/ireland-barbados-british-guyana-1833-39/
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/ireland-barbados-british-guyana-1833-39/#ireland
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Ireland, Barbados and British Guyana</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1833
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">In February 1833 the service companies moved
+						from Gibraltar to Barbados where they arrived on 29th March. In
+						the autumn two companies were detached to Grenada, a third
+						following in January 1834.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Ireland-Barbados-and-British-Guyana.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Between the Wars</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-7.246</NUMBER>
+					<NUMBER>52.655</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/ireland-barbados-british-guyana-1833-39/#barbados
 			</STRING>
 			<STRING name="type">Feature</STRING>
 			<OBJECT name="properties">
@@ -1061,8 +1190,47 @@
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>-59.5431980</NUMBER>
+					<NUMBER>13.1938870</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/ireland-barbados-british-guyana-1833-39/#guyana
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">Ireland, Barbados and British Guyana</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1833
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">In February 1833 the service companies moved
+						from Gibraltar to Barbados where they arrived on 29th March. In
+						the autumn two companies were detached to Grenada, a third
+						following in January 1834.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Ireland-Barbados-and-British-Guyana.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">19th Century</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>-57.9</NUMBER>
+					<NUMBER>6.3</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -1088,6 +1256,16 @@
 					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Preview-mutiny-medal.jpg
 					</STRING>
 					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">19th Century</STRING>
+				</OBJECT>
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Indian Mutiny</STRING>
 				</OBJECT>
 			</ARRAY>
 			<OBJECT name="geometry">
@@ -1124,11 +1302,17 @@
 					<STRING name="title" />
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">19th Century</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>-1.2168</NUMBER>
+					<NUMBER>51.0895</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -1156,6 +1340,12 @@
 					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2017/01/Taku-Thumbnail.jpg
 					</STRING>
 					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Second Opium War</STRING>
 				</OBJECT>
 			</ARRAY>
 			<OBJECT name="geometry">
@@ -1191,6 +1381,12 @@
 					<STRING name="title" />
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">19th Century</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
@@ -1200,7 +1396,7 @@
 			</OBJECT>
 		</OBJECT>
 		<OBJECT>
-			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/67th-burma-1872-75/
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/67th-burma-1872-75/#thayetmo
 			</STRING>
 			<STRING name="type">Feature</STRING>
 			<OBJECT name="properties">
@@ -1225,11 +1421,57 @@
 					<STRING name="title" />
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">19th Century</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>95.1781439</NUMBER>
+					<NUMBER>19.3155555</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/67th-burma-1872-75/#tongkoo
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The 67th in Burma</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1872
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The 67th had been home for six years when, in
+						September 1872, it received orders to move to Burma. Eight
+						companies under the command of Lieutenant Colonel Frederick Jebb
+						embarked the troopship HMS Malabar at Portsmouth, while two
+						remained at Shorncliffe as a depot.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Burma.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">19th Century</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>96.4429564</NUMBER>
+					<NUMBER>18.9430299</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -1261,11 +1503,17 @@
 					<STRING name="title" />
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Second Afghan War</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>69.2074860</NUMBER>
+					<NUMBER>34.5553494</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -1298,11 +1546,17 @@
 					<STRING name="title" />
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">19th Century</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>-1.3183472</NUMBER>
+					<NUMBER>51.0617007</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -1334,11 +1588,17 @@
 					<STRING name="title" />
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Third Anglo-Burmese War</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>96.0891032</NUMBER>
+					<NUMBER>21.9588282</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -1365,6 +1625,12 @@
 					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Marchant.jpg
 					</STRING>
 					<STRING name="title">Lieutenant Colonel Edward Henry Le Marchant</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">19th Century</STRING>
 				</OBJECT>
 			</ARRAY>
 			<OBJECT name="geometry">
@@ -1544,8 +1810,8 @@
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>-0.1275862</NUMBER>
+					<NUMBER>51.5072178</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -1573,6 +1839,12 @@
 					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/1914-Thumbnail.jpg
 					</STRING>
 					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War I</STRING>
 				</OBJECT>
 			</ARRAY>
 			<OBJECT name="geometry">
@@ -1610,16 +1882,22 @@
 					<STRING name="title" />
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War I</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>72.8319514</NUMBER>
+					<NUMBER>18.9582347</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
 		<OBJECT>
-			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/1st-hampshire-marne-aisne/
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/1st-hampshire-marne-aisne/#marne
 			</STRING>
 			<STRING name="type">Feature</STRING>
 			<OBJECT name="properties">
@@ -1644,11 +1922,57 @@
 					<STRING name="title" />
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War I</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>3.178</NUMBER>
+					<NUMBER>48.928</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/1st-hampshire-marne-aisne/#aisne
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Battles of the Marne and the Aisne</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1914
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">After the retreat from Le Cateau, southwards
+						towards Paris, 1st Hampshire then took part in the Allied
+						counter-offences on the Marne and Aisne rivers.  These battles
+						effectively ended Germany’s hopes for a swift victory on the
+						Western Front.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Bucy-Le-Long-Thumbnail.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War I</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>3.383</NUMBER>
+					<NUMBER>49.358</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -1678,6 +2002,12 @@
 					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Plugstreet-Thumbnail.3.jpg
 					</STRING>
 					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War I</STRING>
 				</OBJECT>
 			</ARRAY>
 			<OBJECT name="geometry">
@@ -1713,11 +2043,17 @@
 					<STRING name="title" />
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War I</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>26.186</NUMBER>
+					<NUMBER>40.053</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -1745,11 +2081,17 @@
 					<STRING name="title" />
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War I</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>26.1961705</NUMBER>
+					<NUMBER>40.0611948</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -1864,12 +2206,6 @@
 					<STRING name="label">World War I</STRING>
 				</OBJECT>
 			</ARRAY>
-			<ARRAY name="types">
-				<OBJECT>
-					<STRING name="identifier">timespan</STRING>
-					<STRING name="label">World War I</STRING>
-				</OBJECT>
-			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
@@ -1951,8 +2287,8 @@
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>2.92</NUMBER>
+					<NUMBER>50.94</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -1991,8 +2327,8 @@
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>34.518</NUMBER>
+					<NUMBER>31.502</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -2019,6 +2355,12 @@
 					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Aden.jpg
 					</STRING>
 					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War I</STRING>
 				</OBJECT>
 			</ARRAY>
 			<OBJECT name="geometry">
@@ -2054,11 +2396,17 @@
 					<STRING name="title" />
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War I</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>45.579</NUMBER>
+					<NUMBER>34.518</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -2096,8 +2444,8 @@
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>3.8922260</NUMBER>
+					<NUMBER>49.1663440</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -2113,8 +2461,7 @@
 			<ARRAY name="descriptions">
 				<OBJECT>
 					<STRING name="lang">en</STRING>
-					<STRING name="value">The Elimination of the Salients: 8th August –
-						14th September 1918</STRING>
+					<STRING name="value">The Elimination of the Salients: 8th August – 4th September 1918</STRING>
 				</OBJECT>
 			</ARRAY>
 			<ARRAY name="depictions">
@@ -2122,6 +2469,12 @@
 					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Final-100-Days.Thumbnail-520x434.jpg
 					</STRING>
 					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War I</STRING>
 				</OBJECT>
 			</ARRAY>
 			<OBJECT name="geometry">
@@ -2155,11 +2508,17 @@
 					<STRING name="title" />
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War I</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>3.1724620</NUMBER>
+					<NUMBER>50.1216360</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -2197,7 +2556,7 @@
 			</OBJECT>
 		</OBJECT>
 		<OBJECT>
-			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/19th-battalion-russia-1919/
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/19th-battalion-russia-1919/#omsk
 			</STRING>
 			<STRING name="type">Feature</STRING>
 			<OBJECT name="properties">
@@ -2224,8 +2583,74 @@
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>73.3645204</NUMBER>
+					<NUMBER>54.9913545</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/19th-battalion-russia-1919/#ekaterinburg
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">1/9th Hampshire in Russia</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1919
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">By the end of 1918, having spent most of the
+						war in India, comprising of 32 officers and 945 other ranks, with
+						the commanding officer Lt Col Robert Johnson they were sent as
+						reinforcements for the British in Russia.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Train.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>60.6454086</NUMBER>
+					<NUMBER>56.8430993</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/19th-battalion-russia-1919/#vladivostok
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">1/9th Hampshire in Russia</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1919
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">By the end of 1918, having spent most of the
+						war in India, comprising of 32 officers and 945 other ranks, with
+						the commanding officer Lt Col Robert Johnson they were sent as
+						reinforcements for the British in Russia.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Train.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>131.9112975</NUMBER>
+					<NUMBER>43.1332484</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -2252,6 +2677,12 @@
 					<STRING name="title" />
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Irish War of Independence</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
@@ -2261,7 +2692,7 @@
 			</OBJECT>
 		</OBJECT>
 		<OBJECT>
-			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/1st-hampshire-turkey-egypt-1920-25/
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/1st-hampshire-turkey-egypt-1920-25/#turkey
 			</STRING>
 			<STRING name="type">Feature</STRING>
 			<OBJECT name="properties">
@@ -2286,11 +2717,63 @@
 					<STRING name="title" />
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Between the Wars</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Between the Wars</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>28.9783589</NUMBER>
+					<NUMBER>41.0082376</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/1st-hampshire-turkey-egypt-1920-25/#egypt
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">1st Hampshire in Turkey and Egypt 1920 - 1925
+				</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1920
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">On 30th March 1920, having been back in England
+						for less than a year, 1st Hampshire left England and sailed for
+						Constantinople in Turkey to join the Army of the Black Sea.
+					</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/Cairo-Thumbnail.sized_.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Between the Wars</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>29.9554437</NUMBER>
+					<NUMBER>31.2252098</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -2318,11 +2801,17 @@
 					<STRING name="title" />
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Between the Wars</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>35.3035460</NUMBER>
+					<NUMBER>32.6996350</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -2349,6 +2838,12 @@
 					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/Preview-Training.jpg
 					</STRING>
 					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Between the Wars</STRING>
 				</OBJECT>
 			</ARRAY>
 			<OBJECT name="geometry">
@@ -2507,8 +3002,8 @@
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>14</NUMBER>
+					<NUMBER>32</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -2702,8 +3197,8 @@
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>13.8</NUMBER>
+					<NUMBER>41.5</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -2741,8 +3236,8 @@
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>-0.5827681</NUMBER>
+					<NUMBER>49.3360193</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -2779,13 +3274,13 @@
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>-0.5827681</NUMBER>
+					<NUMBER>49.3360193</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
 		<OBJECT>
-			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/7th-battalion-north-west-europe/
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/7th-battalion-north-west-europe/#maltot
 			</STRING>
 			<STRING name="type">Feature</STRING>
 			<OBJECT name="properties">
@@ -2819,8 +3314,48 @@
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>-0.4262667</NUMBER>
+					<NUMBER>49.1329065</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/7th-battalion-north-west-europe/#bremerhaven
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">7th Hampshire in North West Europe</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1944
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">After landing on 22th June 1944, 7th Hampshire
+						would go on to fight bitter battles in Normandy before crossing
+						the River Seine at the end of August.  Next they took part in
+						Operation Market Garden in Holland before entering Germany,
+						celebrating VE Day near Bremerhaven.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/09/7th-Bn-Thumbnail.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">World War II</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>8.5809425</NUMBER>
+					<NUMBER>53.5395845</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -2864,7 +3399,7 @@
 			</OBJECT>
 		</OBJECT>
 		<OBJECT>
-			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/territorial-battalions-post-war-1946/
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/territorial-battalions-post-war-1946/#luneburg
 			</STRING>
 			<STRING name="type">Feature</STRING>
 			<OBJECT name="properties">
@@ -2888,11 +3423,95 @@
 					<STRING name="title" />
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Post War</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
-					<NUMBER>10</NUMBER>
-					<NUMBER>60</NUMBER>
+					<NUMBER>10.4160637</NUMBER>
+					<NUMBER>53.2478704</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/territorial-battalions-post-war-1946/#athens
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Territorial Battalions Post War</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1946
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The end of the War in Europe saw 128 Brigade
+						with the 1/4th and 5th Hampshire going into Austria to guard the
+						Austrian/Yugoslav border, to keep the peace and deal with the many
+						displaced persons.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/PreviewChina.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Post War</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>23.7275388</NUMBER>
+					<NUMBER>37.9838096</NUMBER>
+				</ARRAY>
+			</OBJECT>
+		</OBJECT>
+		<OBJECT>
+			<STRING name="@id">https://www.royalhampshireregiment.org/about-the-museum/timeline/territorial-battalions-post-war-1946/#austria
+			</STRING>
+			<STRING name="type">Feature</STRING>
+			<OBJECT name="properties">
+				<STRING name="title">The Territorial Battalions Post War</STRING>
+				<STRING name="url">https://www.royalhampshireregiment.org/about-the-museum/timeline/#1946
+				</STRING>
+			</OBJECT>
+			<ARRAY name="descriptions">
+				<OBJECT>
+					<STRING name="lang">en</STRING>
+					<STRING name="value">The end of the War in Europe saw 128 Brigade
+						with the 1/4th and 5th Hampshire going into Austria to guard the
+						Austrian/Yugoslav border, to keep the peace and deal with the many
+						displaced persons.</STRING>
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="depictions">
+				<OBJECT>
+					<STRING name="@id">https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/PreviewChina.jpg
+					</STRING>
+					<STRING name="title" />
+				</OBJECT>
+			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Post War</STRING>
+				</OBJECT>
+			</ARRAY>
+			<OBJECT name="geometry">
+				<STRING name="type">Point</STRING>
+				<ARRAY name="coordinates">
+					<NUMBER>14</NUMBER>
+					<NUMBER>47</NUMBER>
 				</ARRAY>
 			</OBJECT>
 		</OBJECT>
@@ -3048,6 +3667,12 @@
 					<STRING name="title" />
 				</OBJECT>
 			</ARRAY>
+			<ARRAY name="types">
+				<OBJECT>
+					<STRING name="identifier">timespan</STRING>
+					<STRING name="label">Post War</STRING>
+				</OBJECT>
+			</ARRAY>
 			<OBJECT name="geometry">
 				<STRING name="type">Point</STRING>
 				<ARRAY name="coordinates">
@@ -3085,7 +3710,7 @@
 			<ARRAY name="types">
 				<OBJECT>
 					<STRING name="identifier">timespan</STRING>
-					<STRING name="label">Cold War</STRING>
+					<STRING name="label">Post War</STRING>
 				</OBJECT>
 			</ARRAY>
 			<OBJECT name="geometry">
